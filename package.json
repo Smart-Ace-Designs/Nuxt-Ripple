@@ -19,7 +19,7 @@
     "vue-router": "^5.7.6"
   },
   "devDependencies": {
-    "@nuxt/devtools": "^4.3.0",
+    "@nuxt/devtools": "^4.4.0",
     "oxfmt": "^0.84.0"
   }
 }
